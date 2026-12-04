@@ -1,0 +1,8 @@
+interface:
+  display_name: "游戏海报提示词"
+  short_description: "根据实机截图和卖点，为即梦与 ChatGPT 图像生成写游戏海报提示词和排版说明"
+  default_prompt: "用 $game-poster-prompts，根据我的游戏截图、名称和标语，写一版即梦和一版 ChatGPT 图像生成提示词。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
