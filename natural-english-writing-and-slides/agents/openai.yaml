@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文文书与 PPT 去 AI 味 | Natural English"
+  short_description: "Polish English prose and slides for multilingual writers"
+  default_prompt: "Use $natural-english-writing-and-slides to revise my English draft or slides, keeping my facts and voice."
